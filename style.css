@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 320px;
+    max-width: 1920px;
+    height: 100%;
+    min-height: 100dvh;
+    max-height: none;
+
+    color: #292631;
+    background-color: #f3e5ab;
+}
+header {
+    font-size: 19px;
+    margin: 40px 0 35px 0;
+}
+
+#navigator {
+    margin: 70px auto 110px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+}
+.quick {
+    width: 150px;
+    height: 150px;
+    border-radius: 19px;
+}
+footer {
+    color: #827b70;
+}
+button {
+    background-color: #e9e7f0;
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+small {
+    font-size: 10px;
+}
+button:hover {
+    transform: scale(1.05);
+    background-color: #d8cbb7;
+    cursor: pointer;
+    
+}
+#menu {
+    position: fixed;
+    top: 30px;
+    left: 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    cursor: pointer;
+    z-index: 10;
+}
+#menuBtn {
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
+}
+#homeBtn,
+#computerBtn,
+#factBtn,
+#progressBtn,
+#settingBtn {
+
+    padding: 12px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+#sidebar button:hover {
+    color: #b8860b;
+    border-bottom: 2px solid #e9c46a;
+    font-weight: bold;
+}
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    border-right: 8px solid #fffdf0;
+    height: 100vh;
+    width: 230px;
+    padding: 20px;
+    display: flex;
+    border-radius: 10px;
+    flex-direction: column;
+    gap: 25px;
+    background-color: #fff3bf;
+
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+#homeBtn {
+    margin-top: 20px;
+}
+#setting {
+    margin-top: 100px;
+}
+#sidebar.active {
+    transform: translateX(0);
+}
+
+#Scomputer {
+    
+}
